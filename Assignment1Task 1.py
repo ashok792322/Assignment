@@ -1,0 +1,10 @@
+# Task 1: Perform Basic Mathematical operations.
+n1=input('Enter the first number: ')
+n2=input('Enter the second number: ')
+n1=int(n1)
+n2=int(n2)
+add=(n1+n2)
+sub=(n1-n2)
+mul=(n1*n2)
+div=(n1/n2)
+print("Addition:",add,"\n","Subtraction:", sub ,"\n", "Multiplication:",mul ,"\n", "Division :", div )
